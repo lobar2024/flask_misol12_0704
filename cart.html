@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Dokon savatchasi</h2>
+
+    <p></p>
+
+    <table border = '1'>
+        <tr>
+            <th>Mahsulot</th>
+            <th>Miqdor</th>
+            <th>Narx</th>
+        </tr>
+
+        {% for c in cart %}
+        <tr>
+            <td>{{ c.item }}</td>
+            <td>{{ c.qty }}</td>
+            <td>{{ c.price }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
